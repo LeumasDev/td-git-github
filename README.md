@@ -1,6 +1,6 @@
 # club Cybersecurite
 
-Bienvenue au Club cybersecurite de notre établissement.
+Bienvenue au club cybersecurite de notre établissement, ouvert aux passionnés du numérique.
 
 ## Objectif
 
