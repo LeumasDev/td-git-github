@@ -1,6 +1,6 @@
 # club Cybersecurite
 
-Bienvenue au Club des passionnes du numerique.
+Bienvenue au Club cybersecurite de notre établissement.
 
 ## Objectif
 
